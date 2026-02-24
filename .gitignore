@@ -1,0 +1,40 @@
+# SirenMaster GitHub Ignore
+# Menjaga repositori tetap ringan dan bersih
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+
+# Data (Penting: Dataset audio dikecualikan karena ukurannya >1.4 GB)
+data/raw/
+data/processed/
+data/augmented/
+data/features/X_dataset.npy
+data/features/y_labels.npy
+
+# Log & Laporan Sementara
+data/raw/data_log.csv
+laporan/visualisasi/
+*.log
+
+# Model (Hanya simpan model final jika perlu, tapi biasanya .h5 besar diabaikan jika >100MB)
+# models/*.h5
+
+# IDE
+.vscode/
+.idea/
+.gemini/
+.agent/
+brain/
+implementation_plan.md
+task.md
+walkthrough.md
+
+# Windows
+Thumbs.db
+desktop.ini

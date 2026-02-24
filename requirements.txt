@@ -1,0 +1,15 @@
+librosa
+numpy
+pandas
+audiomentations
+tensorflow
+yt-dlp
+matplotlib
+scipy
+pydub
+soundfile
+tqdm
+sounddevice
+plyer
+seaborn
+scikit-learn
